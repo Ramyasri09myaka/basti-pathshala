@@ -1,0 +1,268 @@
+/* General Reset */
+body {
+  font-family: 'Segoe UI', sans-serif;
+  margin: 0;
+  padding: 0;
+  background-color: #f3f7f9;
+  color: #333;
+}
+
+h1, h2 {
+  color: #2c3e50;
+}
+
+/* Navbar */
+.navbar {
+  background-color: #2980b9;
+  color: white;
+  padding: 15px 30px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+}
+
+.navbar ul {
+  list-style: none;
+  display: flex;
+  gap: 20px;
+  padding: 0;
+  margin: 0;
+}
+
+.navbar a {
+  color: white;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+.navbar a:hover {
+  text-decoration: underline;
+}
+
+/* Section Styles */
+.home-section, .form-section, .about-section {
+  padding: 40px 20px;
+  max-width: 800px;
+  margin: auto;
+  background: white;
+  margin-top: 20px;
+  border-radius: 10px;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+}
+
+/* Form Styling */
+form {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+input, textarea {
+  padding: 12px;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  font-size: 16px;
+}
+
+button {
+  background-color: #2980b9;
+  color: white;
+  padding: 12px;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  font-weight: bold;
+}
+
+button:hover {
+  background-color: #1f618d;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .navbar {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .navbar ul {
+    flex-direction: column;
+    gap: 10px;
+    margin-top: 10px;
+  }
+}
+.banner-image {
+  width: 100%;
+  max-height: 400px;
+  object-fit: cover;
+  border-radius: 12px;
+  margin-bottom: 20px;
+}
+
+.work-section, .testimonial-section {
+  padding: 40px 20px;
+  max-width: 1000px;
+  margin: auto;
+}
+
+.work-cards, .testimonial-cards {
+  display: flex;
+  gap: 20px;
+  flex-wrap: wrap;
+  justify-content: center;
+}
+
+.work-card, .testimonial-card {
+  background: white;
+  border-radius: 10px;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+  padding: 20px;
+  width: 300px;
+  text-align: center;
+}
+
+.work-card img, .testimonial-card img {
+  width: 100%;
+  height: 200px;
+  object-fit: cover;
+  border-radius: 8px;
+  margin-bottom: 10px;
+}
+
+.testimonial-card p {
+  font-style: italic;
+}
+.about-section {
+  padding: 40px 20px;
+  max-width: 900px;
+  margin: auto;
+  background-color: white;
+  border-radius: 10px;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+  margin-top: 20px;
+}
+
+.about-section p {
+  margin-bottom: 16px;
+  line-height: 1.6;
+}
+
+.about-section h3 {
+  margin-top: 30px;
+  margin-bottom: 10px;
+  color: #2c3e50;
+}
+
+.social-links {
+  list-style-type: none;
+  padding-left: 0;
+}
+
+.social-links li {
+  margin-bottom: 8px;
+}
+
+.social-links a {
+  color: #2980b9;
+  text-decoration: none;
+  font-weight: bold;
+}
+input, textarea {
+  padding: 12px;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  font-size: 16px;
+  width: 100%;
+  box-sizing: border-box;
+}
+.core-values {
+  list-style: none;
+  padding: 0;
+  margin-top: 20px;
+}
+
+.core-values li {
+  margin-bottom: 8px;
+  font-weight: 500;
+}
+
+.cta-text {
+  margin-top: 30px;
+  font-weight: bold;
+  color: #2c3e50;
+}
+
+/* Work & Testimonials */
+.work-cards, .testimonial-cards {
+  display: flex;
+  gap: 20px;
+  flex-wrap: wrap;
+  justify-content: center;
+}
+
+.work-card, .testimonial-card {
+  background: white;
+  border-radius: 10px;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+  padding: 20px;
+  width: 300px;
+  text-align: center;
+}
+
+.work-card img, .testimonial-card img {
+  width: 100%;
+  height: 200px;
+  object-fit: cover;
+  border-radius: 8px;
+  margin-bottom: 10px;
+}
+
+.testimonial-card p {
+  font-style: italic;
+}
+
+.social-links a:hover {
+  text-decoration: underline;
+}
+.home-section {
+  padding: 2rem;
+  background-color: #f5f9ff;
+  color: #1a1a1a;
+  max-width: 900px;
+  margin: auto;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  line-height: 1.6;
+}
+
+.main-heading {
+  text-align: center;
+  font-size: 2.2rem;
+  color: #0d47a1;
+  margin-bottom: 2rem;
+  font-weight: bold;
+}
+
+.info-block {
+  background-color: #ffffff;
+  padding: 1.2rem 1.5rem;
+  margin-bottom: 1.5rem;
+  border-radius: 12px;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+}
+
+.info-block h3 {
+  font-size: 1.3rem;
+  color: #1565c0;
+  margin-bottom: 0.5rem;
+}
+
+.info-block ul {
+  padding-left: 1.5rem;
+  list-style-type: disc;
+}
+
+.info-block li {
+  margin-bottom: 0.4rem;
+}
+
